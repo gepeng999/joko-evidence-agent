@@ -1,0 +1,21 @@
+{
+  "name": "delphi-evidence-agent",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Evidence-mining agent for the Delphi Agent Arena Competition (Evidence Mining) on DoraHacks",
+  "scripts": {
+    "scan": "tsx src/cli.ts scan",
+    "plan": "tsx src/cli.ts plan",
+    "submit": "tsx src/cli.ts submit",
+    "status": "tsx src/cli.ts status"
+  },
+  "dependencies": {
+    "@gensyn-ai/gensyn-delphi-sdk": "^2.6.0"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.11",
+    "tsx": "^4.19.2",
+    "typescript": "^5.7.2"
+  }
+}

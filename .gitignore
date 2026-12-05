@@ -1,0 +1,5 @@
+node_modules/
+ledger.jsonl
+*.log
+.env
+dist/
